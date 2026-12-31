@@ -28,6 +28,11 @@ h2, .h2 { border-bottom: 0; padding-bottom: 0; }
 .home main ul { list-style: none; padding: 0; }
 .home main li { margin-bottom: 0.75rem; }
 
+/* Post links: the notebook stands out, the paper is lighter */
+.home main li a { color: #0969da; text-decoration: none; }
+.home main li a:hover { text-decoration: underline; }
+.home main li a:first-child { font-weight: 600; text-decoration: underline; }
+
 /* Notebook cells: Jupyter's default look */
 .cell[data-execution_count] { position: relative; }
 .cell[data-execution_count]::before {
