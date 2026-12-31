@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - bio.qmd
+    - "notebooks/*.ipynb"
+
+website:
+  title: "Adi Kalidindi"
+  site-url: https://adivarma27.github.io
+  search: false
+  navbar:
+    collapse: false
+    right:
+      - text: Posts
+        href: index.qmd
+      - text: Bio
+        href: bio.qmd
+
+# Notebooks are published with the outputs saved in them. They are not re-run.
+format:
+  html:
+    theme: [default, theme.scss]
+    highlight-style: monochrome
+    toc: false
+    code-copy: true
+    code-overflow: wrap

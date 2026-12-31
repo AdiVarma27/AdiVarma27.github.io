@@ -1,0 +1,9 @@
+---
+pagetitle: "Adi Kalidindi"
+body-classes: simple home
+# One line per post, in the order you want: - [Title](notebooks/file.ipynb) description
+---
+
+## Time Series Forecasting
+
+- [NLinear](notebooks/nlinear.ipynb) - a simple, single-layer linear model designed specifically to handle distribution shifts in long-term time series forecasting (LTSF) without complex neural network layers.

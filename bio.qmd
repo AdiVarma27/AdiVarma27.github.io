@@ -1,0 +1,16 @@
+---
+pagetitle: "Bio"
+body-classes: simple
+---
+
+## About me
+
+I'm an Applied Scientist at Amazon Ads, NYC. I've worked on problems in advertising, marketing, and healthcare. I like understanding models by building them myself.
+
+## Contact me
+
+[avkalidi@alumni.cmu.edu](mailto:avkalidi@alumni.cmu.edu)
+
+[kadityavarma27@gmail.com](mailto:kadityavarma27@gmail.com)
+
+[linkedin.com/in/adivarma27](https://www.linkedin.com/in/adivarma27/)

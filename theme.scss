@@ -1,0 +1,58 @@
+/*-- scss:defaults --*/
+$white: #fff;
+$black: #000;
+$body-bg: $white;
+$body-color: $black;
+$primary: $black;
+$link-color: $black;
+$navbar-bg: $white;
+$navbar-fg: $black;
+$navbar-hl: $black;
+$code-color: $black;
+$code-bg: #f5f5f5;
+$text-muted: $black;
+$border-color: $black;
+$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-weight: 600;
+
+/*-- scss:rules --*/
+.navbar { border: 0; }
+.navbar-title { font-weight: 600; }
+h2, .h2 { border-bottom: 0; padding-bottom: 0; }
+
+/* Main page and Bio: small section headings */
+.simple main h2 { font-size: 1.1rem; margin: 0 0 1rem; }
+.simple main section + section { margin-top: 2.5rem; }
+
+/* Homepage: a plain list of titles */
+.home main ul { list-style: none; padding: 0; }
+.home main li { margin-bottom: 0.75rem; }
+
+/* Notebook cells: Jupyter's default look */
+.cell[data-execution_count] { position: relative; }
+.cell[data-execution_count]::before {
+  content: "[" attr(data-execution_count) "]:";
+  position: absolute;
+  right: 100%;
+  top: 0.65rem;
+  margin-right: 0.75rem;
+  color: #616161;
+  font-family: $font-family-monospace;
+  font-size: 0.85rem;
+}
+@media (max-width: 767px) {
+  .cell[data-execution_count]::before { position: static; }
+}
+
+div.sourceCode { background: #f5f5f5; border: 1px solid #e0e0e0; border-radius: 0; }
+pre.sourceCode, code.sourceCode { color: $black; background: transparent; }
+code span { color: inherit; font-weight: 400; font-style: normal; }
+code span.kw, code span.cf, code span.im { color: #008000; font-weight: 700; }
+code span.bu, code span.va { color: #008000; }
+code span.cn { color: #008000; font-weight: 700; }
+code span.fu { color: #0000ff; }
+code span.op { color: #aa22ff; font-weight: 700; }
+code span.dv, code span.fl, code span.bn { color: #008800; }
+code span.st, code span.ss, code span.ch, code span.vs, code span.sc { color: #ba2121; }
+code span.co { color: #408080; font-style: italic; }
+code span.at { color: #aa22ff; }

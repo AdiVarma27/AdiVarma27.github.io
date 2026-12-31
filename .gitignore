@@ -1,0 +1,9 @@
+_site/
+.quarto/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+data/
+checkpoints/
+*.pt
+*.pth
