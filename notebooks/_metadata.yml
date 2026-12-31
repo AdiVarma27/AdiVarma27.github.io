@@ -1,0 +1,6 @@
+# Layout for every notebook: wider than other pages, with section links on the right
+toc: true
+format:
+  html:
+    grid:
+      body-width: 900px
