@@ -6,4 +6,4 @@ body-classes: simple home
 
 ## Time Series Forecasting
 
-- [NLinear](notebooks/nlinear.ipynb) - a simple, single-layer linear model designed specifically to handle distribution shifts in long-term time series forecasting (LTSF) without complex neural network layers.
+- [NLinear](notebooks/nlinear.ipynb) ([2205.13504](https://arxiv.org/abs/2205.13504)) - a simple, single-layer linear model designed specifically to handle distribution shifts in long-term time series forecasting (LTSF) without complex neural network layers.
