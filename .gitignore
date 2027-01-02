@@ -7,3 +7,5 @@ data/
 checkpoints/
 *.pt
 *.pth
+anaconda_projects/
+.virtual_documents/
