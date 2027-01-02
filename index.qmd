@@ -6,4 +6,4 @@ body-classes: simple home
 
 ## Time Series Forecasting
 
-- [Linear & NLinear](notebooks/nlinear.ipynb) ([paper](https://arxiv.org/abs/2205.13504)) - single-layer linear models for long-term forecasting. NLinear uses the most recent value as the level. It shifts the inputs by that value, which forces the model to learn the deltas, then adds it back. This helps when a series moves to a new level.
+- [NLinear & DLinear](notebooks/linear.ipynb) ([paper](https://arxiv.org/abs/2205.13504)) - simple linear models for long-term forecasting. NLinear predicts changes from the most recent value, which helps when a series moves to a new level. DLinear forecasts the trend and remainder separately, which helps when there is a clear trend.
